@@ -55,6 +55,25 @@ const Stack = createNativeStackNavigator();
 - navigation.goBack  
 - navigation.popToTop  
 
+## [Tab navigation]  
+### Install library  
+```npm install @react-navigation/bottom-tabs```  
+
+### Create tab-based navigation  
+```
+import { NavigationContainer } from '@react-navigation/native';
+import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+...
+<NavigationContainer>
+  <Tab.Navigator>
+    <Tab.Screen name="Home" component={HomeScreen} />
+    <Tab.Screen name="Settings" component={SettingsScreen} />
+  </Tab.Navigator>
+</NavigationContainer>
+```
+
+
 [react-native-screens]: https://reactnavigation.org/docs/getting-started
 [Native-stack]: https://reactnavigation.org/docs/hello-react-navigation
 [Navigating]: https://reactnavigation.org/docs/navigating
+[Tab navigation]: https://reactnavigation.org/docs/tab-based-navigation/
